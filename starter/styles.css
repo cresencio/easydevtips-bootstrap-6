@@ -1,0 +1,29 @@
+/* Keep custom styles here. Bootstrap provides the layout and components. */
+:root {
+  color-scheme: light;
+}
+
+.badge {
+  white-space: normal;
+}
+
+/* Make keyboard focus easy to see, including the skip link. */
+:focus-visible {
+  outline: 3px solid #5630a8;
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  background: #241442;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
