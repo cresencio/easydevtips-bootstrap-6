@@ -66,13 +66,29 @@ The [starter page](starter/index.html) is a reusable beginning. Video links will
 
 ## Work through lesson 01
 
-1. Open the three files in `lessons/01-first-page/start/`. Follow their step comments and preview `index.html` as you work.
-2. Add a header and navigation, then a main area with one page heading and a short introduction.
-3. Create a Bootstrap container and row. Add three cards in columns using `col-12 md:col-4`: one card per row on small screens and three across from the medium breakpoint.
-4. Add an alert that identifies the Bootstrap alpha version. Use Bootstrap 6 button classes such as `btn-solid theme-primary`.
-5. Add a button and a collapse panel for a practice tip. Match the button's target and `aria-controls` to the panel's `id`; start with `aria-expanded="false"`.
-6. In `main.js`, make the practice button update the page's status message. A `role="status"` region lets assistive technology announce the update.
-7. Add your small custom styles in `styles.css`, then compare your work with the three files in `finish/`.
+Open the three files in `lessons/01-first-page/start/` and preview the page. The numbered steps below match the starter HTML comments and the JavaScript exercise. Work through them in order; you do not need Copilot.
+
+1. **Header and navigation:** Add the brand link and simple navigation using the finished example's flex classes. Keep the links visible at small widths.
+2. **Hero and alpha notice:** Replace the initial greeting with the hero, one page heading, and the practice link. Add the alpha notice using the alert component.
+3. **Responsive cards:** Create a container row with three cards in columns using `col-12 md:col-4`. Preview at 767px and 768px to see the breakpoint.
+4. **Bootstrap interaction:** Add the button and collapse panel for a practice tip. Match `data-bs-target` and `aria-controls` to the panel's `id`; start with `aria-expanded="false"`.
+5. **Your own JavaScript:** Add `#complete-practice` and `#practice-status` to the HTML. Follow Step 5 in `main.js` to change the status text when the button is clicked. Use `role="status"` on the message.
+6. **Finish and compare:** Add the footer and the small custom styles from the finished page. Compare all three files with `finish/`, then run the checks below.
+
+### Caption-only demo: one clear result per step
+
+Use the completed page as the opening shot, then switch back to the starter. Record these six small edits in sequence. The captions explain why the change matters, not every line of code.
+
+| Step | On-screen caption | Show the result |
+| --- | --- | --- |
+| 1 | Keep navigation simple: let links wrap instead of hiding them. | Resize from desktop to 320px. Both links remain reachable; no horizontal scrolling. |
+| 2 | A page needs one clear heading and a next action. | Click the hero link to move to the practice section after it exists. Show the alpha notice. |
+| 3 | Mobile first: 12 columns on small screens, 4 at medium and up. | Drag from 767px to 768px. Three stacked cards change to three across. |
+| 4 | Bootstrap handles the interaction when the target matches the panel. | Open and close the tip with the keyboard; show the changing `aria-expanded` state. |
+| 5 | This is our JavaScript, not Bootstrap's collapse behavior. | Click Mark practice complete. Only the status message changes; refresh resets the exercise. |
+| 6 | Check the page as a reader, not just as a coder. | Show the finished view, Tab through controls, and check Console and Network. |
+
+If a check fails while recording, stop and investigate the mismatch; don't hide it with a cut. The goal is a usable responsive first page, not more components.
 
 These are Bootstrap **6** examples. Bootstrap 5 tutorials use some different class names; for example, this lesson uses `md:col-4` rather than `col-md-4`.
 
