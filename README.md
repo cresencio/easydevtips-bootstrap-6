@@ -43,6 +43,7 @@ easydevtips-bootstrap-6/
 |   |-- styles.css
 |   `-- main.js
 `-- lessons/
+    |-- 02-mobile-navigation/ (start/ and finish/)
     `-- 01-first-page/
         |-- start/
         |   |-- index.html
@@ -61,6 +62,7 @@ easydevtips-bootstrap-6/
 | Lesson | What you will build | Files |
 | --- | --- | --- |
 | 01: First page | A responsive learning page with navigation, a hero, cards, an alpha notice, a collapsible practice tip, and a practice button | [Start](lessons/01-first-page/start/index.html) · [Finish](lessons/01-first-page/finish/index.html) |
+| 02: Responsive navigation | Add a mobile menu to the existing page without hiding desktop links | [Start](lessons/02-mobile-navigation/start/index.html) · [Finish](lessons/02-mobile-navigation/finish/index.html) |
 
 The [starter page](starter/index.html) is a reusable beginning. Video links will be added when available; visit the [channel](https://www.youtube.com/@easydevtips) for the series.
 
@@ -91,6 +93,24 @@ Use the completed page as the opening shot, then switch back to the starter. Rec
 If a check fails while recording, stop and investigate the mismatch; don't hide it with a cut. The goal is a usable responsive first page, not more components.
 
 These are Bootstrap **6** examples. Bootstrap 5 tutorials use some different class names; for example, this lesson uses `md:col-4` rather than `col-md-4`.
+
+## Work through lesson 02: responsive navigation
+
+Continue the same page from Lesson 01. Open `lessons/02-mobile-navigation/start/`, preview the page, and update just the header, styles, and small enhancement in `main.js`. No package installs or additional dependencies.
+
+1. Keep the brand and original links. Add a native **Menu** button and put the navigation inside a separate panel with its own ID.
+2. Wire the button to that panel with Bootstrap collapse. Match `data-bs-target` and `aria-controls`; remember that the practice tip has a different target.
+3. Make the panel a full-width row below 768px; use the medium breakpoint to show links directly and hide the menu button on wider screens.
+4. Enable the collapsed mobile menu only once the pinned Bootstrap module loads. Without JavaScript (or if the module cannot load), the links remain visible. Compare the finished files.
+
+| Shot | On-screen caption | Show the result |
+| --- | --- | --- |
+| 1 | Start with the page we already built. | Resize the original header from desktop to 320px. |
+| 2 | Use one button and one matching panel. | At 320px, open with Enter, close with Space; show `aria-expanded`. |
+| 3 | Don't hide a desktop menu. | Resize 767px to 768px and back; check both menu and links. |
+| 4 | A useful page should survive a missing script. | Disable JavaScript or block the bundle, reload, and follow a visible navigation link. Restore JavaScript and check the practice tip separately. |
+
+Before recording, test 320px, 767px and 768px in the browser. Confirm both links can be reached when the mobile menu is open, closed links are not tab stops, the desktop toggle is not a tab stop, focus is visible, the practice tip remains independent, and the page has no horizontal scrolling. This lesson adds one interaction; it does not redesign the page.
 
 ## Check your page
 
