@@ -7,13 +7,37 @@ completeButton.addEventListener("click", () => {
   practiceStatus.textContent = "Nice work! You built and tested your first Bootstrap page.";
 });
 
-// Only hide mobile links after the Bootstrap module actually loads.
-// If it is unavailable or blocked, the original navigation remains visible.
+// Only hide mobile links after both Bootstrap assets work.
+// If either asset is unavailable, the original navigation remains visible.
 const bundle = document.querySelector("#bootstrap-bundle");
 const menuButton = document.querySelector("#mobile-menu-button");
 const navigation = document.querySelector("#lesson-navigation");
 
+// The CSS-only failure case matters too: a missing stylesheet cannot hide
+// the collapse panel even if the module loads correctly.
+function collapseStylesAvailable() {
+  const probe = document.createElement("div");
+  probe.className = "collapse";
+  probe.setAttribute("aria-hidden", "true");
+  document.body.append(probe);
+  const available = getComputedStyle(probe).display === "none";
+  probe.remove();
+  return available;
+}
+
 bundle.addEventListener("load", () => {
-  navigation.classList.add("collapse");
+  if (!collapseStylesAvailable()) return;
+
+  const desktop = window.matchMedia("(min-width: 768px)");
+  function preserveMobileFocus() {
+    if (!desktop.matches && !navigation.classList.contains("show")
+        && navigation.contains(document.activeElement)) {
+      menuButton.focus();
+    }
+  }
+
   menuButton.hidden = false;
+  preserveMobileFocus();
+  navigation.classList.add("collapse");
+  desktop.addEventListener("change", preserveMobileFocus);
 }, { once: true });

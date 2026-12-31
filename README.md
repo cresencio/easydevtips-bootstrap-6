@@ -101,16 +101,16 @@ Continue the same page from Lesson 01. Open `lessons/02-mobile-navigation/start/
 1. Keep the brand and original links. Add a native **Menu** button and put the navigation inside a separate panel with its own ID.
 2. Wire the button to that panel with Bootstrap collapse. Match `data-bs-target` and `aria-controls`; remember that the practice tip has a different target.
 3. Make the panel a full-width row below 768px; use the medium breakpoint to show links directly and hide the menu button on wider screens.
-4. Enable the collapsed mobile menu only once the pinned Bootstrap module loads. Without JavaScript (or if the module cannot load), the links remain visible. Compare the finished files.
+4. Enable the collapsed mobile menu only once the pinned Bootstrap module loads and the collapse stylesheet works. If either asset fails, the links remain visible. Compare the finished files.
 
 | Shot | On-screen caption | Show the result |
 | --- | --- | --- |
 | 1 | Start with the page we already built. | Resize the original header from desktop to 320px. |
 | 2 | Use one button and one matching panel. | At 320px, open with Enter, close with Space; show `aria-expanded`. |
 | 3 | Don't hide a desktop menu. | Resize 767px to 768px and back; check both menu and links. |
-| 4 | A useful page should survive a missing script. | Disable JavaScript or block the bundle, reload, and follow a visible navigation link. Restore JavaScript and check the practice tip separately. |
+| 4 | A useful page should survive a missing script. | Block the JavaScript bundle and CSS separately, reloading each time; the links remain visible and Menu stays hidden. Restore both and check the practice tip separately. |
 
-Before recording, test 320px, 767px and 768px in the browser. Confirm both links can be reached when the mobile menu is open, closed links are not tab stops, the desktop toggle is not a tab stop, focus is visible, the practice tip remains independent, and the page has no horizontal scrolling. This lesson adds one interaction; it does not redesign the page.
+Before recording, test 320px, 767px and 768px in the browser. Confirm both links can be reached when the mobile menu is open, closed links are not tab stops, the desktop toggle is not a tab stop, focus is visible (focus a link on desktop and narrow to mobile with the menu closed; focus should move to Menu), the practice tip remains independent, and the page has no horizontal scrolling. This lesson adds one interaction; it does not redesign the page.
 
 ## Check your page
 
