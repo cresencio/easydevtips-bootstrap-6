@@ -20,7 +20,7 @@ There is no npm, Parcel, Sass, or build step. Git is useful for saving your prog
 3. In the Explorer, right-click `lessons/01-first-page/finish/index.html` and choose **Show Preview**. Alternatively, open that file and run **Live Preview: Show Preview** from the Command Palette (`Ctrl+Shift+P` on Windows).
 4. Edit a file and save it. Live Preview refreshes the page. For browser developer tools and mobile testing, use **Live Preview: Show Preview (External Browser)**.
 
-Preview `lessons/01-first-page/start/index.html` to work through the lesson, or `starter/index.html` for a small starting point of your own. Each folder has its own HTML, CSS, and JavaScript files; it does not depend on another example folder.
+Preview `lessons/01-first-page/start/index.html` to work through Lesson 01, or `starter/index.html` for a small starting point of your own. To continue with the merged responsive-navigation lesson, preview `lessons/02-mobile-navigation/start/index.html` and follow the Lesson 02 steps below. Each lesson folder has its own HTML, CSS, and JavaScript files; it does not depend on another example folder.
 
 If Python is **already installed**, you can instead open VS Code's terminal at this repository's root and run:
 
