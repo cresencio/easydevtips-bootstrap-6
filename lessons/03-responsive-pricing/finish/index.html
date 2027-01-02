@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Build pricing cards that keep their layout when content grows.">
+    <title>Responsive pricing cards | easydevtips Bootstrap 6</title>
+    <!-- Bootstrap 6 alpha: CSS and JavaScript are pinned to the same version. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <link href="styles.css" rel="stylesheet">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container py-3 d-flex flex-wrap align-items-center justify-content-between gap-3">
+        <a class="brand" href="https://www.youtube.com/@easydevtips">easydevtips</a>
+        <!-- Links are usable before JavaScript loads; main.js enables the mobile menu. -->
+        <button class="btn-outline theme-primary site-nav__toggle" type="button" id="mobile-menu-button"
+          data-bs-toggle="collapse" data-bs-target="#lesson-navigation" aria-controls="lesson-navigation"
+          aria-expanded="false" hidden>Menu</button>
+        <div class="site-nav__panel" id="lesson-navigation">
+          <nav class="d-flex flex-wrap gap-4" aria-label="Main navigation">
+            <a href="#learn">Compare plans</a>
+            <a href="#practice">Try it yourself</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="container py-5" id="main-content" tabindex="-1">
+      <section class="hero mb-5" aria-labelledby="page-title">
+        <p class="badge theme-primary">Lesson 03 · Bootstrap 6 alpha</p>
+        <h1 id="page-title">Pricing cards that grow with the content.</h1>
+        <p class="intro">Build responsive cards that stay readable when the text changes. No fixed heights or extra JavaScript.</p>
+        <a class="btn-solid theme-primary" href="#learn">Compare sample plans</a>
+      </section>
+
+      <!-- An alert component can also display a static informational notice. -->
+      <div class="alert theme-info mb-5">
+        <div>
+          <strong>Learning with Bootstrap 6.0.0-alpha.1.</strong>
+          This is an early preview. Features and class names may change before the stable release.
+        </div>
+      </div>
+
+      <section class="mb-5" id="learn" aria-labelledby="learn-title">
+        <h2 class="mb-3" id="learn-title">Compare sample plans</h2>
+        <p>These are fictional plans for a study group. Nothing is sold here.</p>
+        <!-- Equal-height cards use Alpha 1's flex-column card body. Push the final label down with mt-auto. -->
+        <div class="row g-4">
+          <div class="col-12 md:col-4">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title">Starter</h3>
+                <p class="card-text"><strong>$0</strong> per month</p>
+                <p class="card-text">Try one lesson.</p>
+                <ul><li>One practice page</li></ul>
+                <p class="mt-auto mb-0"><strong>Best for:</strong> a first visit.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 md:col-4">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title">Workshop</h3>
+                <p class="card-text"><strong>$8</strong> per month</p>
+                <p class="card-text">Work through the whole series, keep your finished projects, and revisit the examples while practicing.</p>
+                <ul><li>All practice pages</li><li>Downloadable examples</li></ul>
+                <p class="mt-auto mb-0"><strong>Best for:</strong> learning on your own.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 md:col-4">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="card-title">Study group</h3>
+                <p class="card-text"><strong>$16</strong> per month</p>
+                <p class="card-text">Practice with a small group.</p>
+                <ul><li>All Workshop materials</li><li>Four seats</li><li>Group review guide</li></ul>
+                <p class="mt-auto mb-0"><strong>Best for:</strong> friends learning together.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <p class="mt-4"><a href="#practice">Try the layout exercise</a></p>
+      </section>
+
+      <section id="practice" aria-labelledby="practice-title">
+        <h2 id="practice-title">Your turn to experiment</h2>
+        <p>Open the tip, make the Workshop description twice as long, then check the layout at different widths.</p>
+        <!-- Bootstrap connects this button to the panel using the matching ID. -->
+        <button class="btn-outline theme-primary mb-3" type="button" data-bs-toggle="collapse" data-bs-target="#practice-tip" aria-expanded="false" aria-controls="practice-tip">Show or hide practice tip</button>
+        <div class="collapse" id="practice-tip">
+          <!-- Put padding on the inner card, not on the collapse wrapper. -->
+          <div class="card card-body mb-3">
+            <h3 class="card-title">Stress-test the layout</h3>
+            <p>At 768 pixels and wider, the last labels should align on the same row without fixed heights. On a narrow screen, let every card use its own natural height.</p>
+          </div>
+        </div>
+        <div>
+          <button class="btn-solid theme-primary" type="button" id="complete-practice">Mark practice complete</button>
+          <!-- role="status" lets assistive technology announce our JS update. -->
+          <p class="mt-3" id="practice-status" role="status">Your progress stays on this page until you refresh.</p>
+        </div>
+        <noscript><p>Enable JavaScript to open the tip and mark practice complete. You can still practice by editing longer card copy and resizing the browser.</p></noscript>
+      </section>
+    </main>
+
+    <footer class="container py-4 site-footer">
+      <p class="mb-0">Keep learning with <a href="https://www.youtube.com/@easydevtips">easydevtips on YouTube</a>. One small step at a time.</p>
+    </footer>
+
+    <!-- Bootstrap 6 requires type="module"; data-bs-* controls initialize automatically. -->
+    <script id="bootstrap-bundle" type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+    <!-- Attach the module load listener before deferred module execution. -->
+    <script src="main.js"></script>
+  </body>
+</html>
