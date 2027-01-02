@@ -43,6 +43,7 @@ easydevtips-bootstrap-6/
 |   |-- styles.css
 |   `-- main.js
 `-- lessons/
+    |-- 03-responsive-pricing/ (start/ and finish/)
     |-- 02-mobile-navigation/ (start/ and finish/)
     `-- 01-first-page/
         |-- start/
@@ -63,6 +64,7 @@ easydevtips-bootstrap-6/
 | --- | --- | --- |
 | 01: First page | A responsive learning page with navigation, a hero, cards, an alpha notice, a collapsible practice tip, and a practice button | [Start](lessons/01-first-page/start/index.html) · [Finish](lessons/01-first-page/finish/index.html) |
 | 02: Responsive navigation | Add a mobile menu to the existing page without hiding desktop links | [Start](lessons/02-mobile-navigation/start/index.html) · [Finish](lessons/02-mobile-navigation/finish/index.html) |
+| 03: Responsive pricing cards | Compare sample plans with uneven content and aligned labels | [Start](lessons/03-responsive-pricing/start/index.html) · [Finish](lessons/03-responsive-pricing/finish/index.html) · [Lesson steps](lessons/03-responsive-pricing/README.md) |
 
 The [starter page](starter/index.html) is a reusable beginning. Video links will be added when available; visit the [channel](https://www.youtube.com/@easydevtips) for the series.
 

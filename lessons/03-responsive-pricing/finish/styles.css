@@ -1,0 +1,90 @@
+/* Bootstrap handles the grid and components. These are our small custom touches. */
+:root {
+  color-scheme: light;
+}
+
+.site-header {
+  border-bottom: 1px solid #ded9e8;
+}
+
+.brand {
+  color: #38215d;
+  font-size: 1.25rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.hero h1 {
+  max-width: 20ch;
+  font-size: clamp(2rem, 5vw, 3.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+
+.intro {
+  max-width: 52ch;
+  font-size: 1.125rem;
+}
+
+.step-number {
+  color: #5630a8;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.site-footer {
+  border-top: 1px solid #ded9e8;
+}
+
+/* Long badge text may wrap on narrow screens. */
+.badge {
+  white-space: normal;
+}
+
+:focus-visible {
+  outline: 3px solid #5630a8;
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  background: #241442;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* Lesson 02: the mobile panel is a separate row, not the practice tip. */
+.site-nav__panel {
+  flex: 0 0 100%;
+  min-width: 0;
+}
+
+.site-nav__toggle[hidden] {
+  display: none;
+}
+
+/* At the same medium breakpoint as the cards, navigation is always visible. */
+@media (min-width: 768px) {
+  .site-nav__toggle {
+    display: none;
+  }
+
+  .site-nav__panel {
+    flex: 0 1 auto;
+  }
+
+  .site-nav__panel.collapse:not(.show),
+  .site-nav__panel.collapsing {
+    display: block;
+    height: auto !important; /* Ignore an in-flight mobile collapse on resize. */
+    overflow: visible;
+  }
+}
